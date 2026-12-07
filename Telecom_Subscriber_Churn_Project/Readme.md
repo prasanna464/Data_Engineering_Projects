@@ -60,7 +60,7 @@ Manual data cleaning and reporting are difficult to maintain and are not easily 
 
 **Source CSV Files → Bronze → Silver → Gold → AI/BI Dashboard**
 
-![Medallion Architecture](assets/architecture/medallion_architecture.png)
+![Medallion Architecture](assets/medallion_architecture.png)
 
 | Layer | Purpose | Key Actions |
 |---|---|---|
@@ -71,7 +71,7 @@ Manual data cleaning and reporting are difficult to maintain and are not easily 
 
 ## Pipeline Lineage
 
-![Pipeline Lineage](assets/Pipeline_Lineage.png)
+![Pipeline Lineage](assets/Pipeline_lineage.png)
 
 The pipeline contains 20 tables across the three Medallion layers.
 
@@ -293,7 +293,7 @@ Each source dataset has three Silver objects:
 - Separate valid and rejected records.
 - Add rejection timestamps for rejected records.
 
-![Silver Layer Data Cleaning Steps](assets/architecture/silver_cleaning_steps.png)
+![Silver Layer Data Cleaning Steps](assets/silver_cleaning_steps.png)
 
 **Silver Output:**
 
