@@ -38,7 +38,7 @@ The project uses Lakeflow Spark Declarative Pipelines to define and manage the d
 
 ## Architecture
 
-![End-to-end Medallion Architecture](Assests/Architecture.png)
+![End-to-end Medallion Architecture](Assets/Architecture.png)
 
 ### Overall Data Flow
 
@@ -131,7 +131,7 @@ Key operations:
 - Adds `ingestion_timestamp` to record when each record is ingested.
 - Adds `source_file_name` using source file metadata for traceability.
 
-![Bronze Layer Pipeline](Assests/Bronze_layer_pipeline.png)
+![Bronze Layer Pipeline](Assets/Bronze_layer_pipeline.png)
 
 ### 2. Silver Layer - Data Cleaning and Validation
 
@@ -144,11 +144,11 @@ The Silver layer prepares the raw data for reliable analysis through cleaning, s
 - Standardizes customer names, cities, product names, categories, and order statuses.
 - Converts payment mode values to uppercase.
 
-![Silver Cleaning Steps](Assests/Silver_cleaning_steps.png)
+![Silver Cleaning Steps](Assets/Silver_cleaning_steps.png)
 
 The cleaned streaming table is then used as the input for the next transformation.
 
-![Silver Orders Cleaned Pipeline](Assests/Silver_orders_cleaned_pipeline.png)
+![Silver Orders Cleaned Pipeline](Assets/Silver_orders_cleaned_pipeline.png)
 
 #### Type Conversion - `silver_orders_typed`
 
@@ -162,7 +162,7 @@ The cleaned streaming table is then used as the input for the next transformatio
 order_amount = quantity * unit_price
 ```
 
-![Silver Orders Typed Pipeline](Assests/Silver_orders_typed_pipeline.png)
+![Silver Orders Typed Pipeline](Assets/Silver_orders_typed_pipeline.png)
 
 #### Business Validation Rules
 
@@ -195,7 +195,7 @@ For revenue-focused analysis, the pipeline prepares a reusable delivered-orders 
 | `gold_product_sales` | Product-wise order records, units sold, revenue, average selling price, and ranking |
 | `gold_payment_analysis` | Payment-mode-wise delivered order records, revenue, average transaction value, and ranking |
 
-![Gold Layer Pipeline](Assests/Gold_layer_pipeline.png)
+![Gold Layer Pipeline](Assets/Gold_layer_pipeline.png)
 
 The project documentation also identifies `gold_order_summary` and `gold_sales_summary` as planned extensions. They are not represented here as completed pipeline outputs.
 
@@ -203,7 +203,7 @@ The project documentation also identifies `gold_order_summary` and `gold_sales_s
 
 The Gold-layer datasets are used to build an interactive **Databricks AI/BI Dashboard** for monitoring sales and order performance.
 
-![E-Commerce Sales Analytics Dashboard](Assests/Dashboard.png)
+![E-Commerce Sales Analytics Dashboard](Assets/Dashboard.png)
 
 ### Dashboard Insights
 
