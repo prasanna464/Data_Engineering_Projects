@@ -521,25 +521,25 @@ The project uses four Gold materialized views as data sources for a four-page Da
 
 ### Page 1 – Executive Overview
 
-![Executive Overview](assets/dashboard/Executive_Overview.png)
+![Executive Overview](assets/Dashboard/Executive_Overview.png)
 
 Provides management with a high-level overview of telecom business performance through subscriber KPIs, churn rate, revenue, ticket volume, and subscriber distribution.
 
 ### Page 2 – Subscriber Churn Analysis
 
-![Subscriber Churn Analysis](assets/dashboard/Subscriber_Churn_Analysis.png)
+![Subscriber Churn Analysis](assets/Dashboard/Subscriber_Churn_Analysis.png)
 
 Analyzes subscriber churn patterns by plan type, ticket frequency, and network usage bands to identify customer segments with higher churn rates.
 
 ### Page 3 – Usage & Revenue Analysis
 
-![Usage and Revenue Analysis](assets/dashboard/Usage_Revenue_Analysis.png)
+![Usage and Revenue Analysis](assets/Dashboard/Usage_Revenue_Analysis.png)
 
 Highlights customer data consumption, voice usage, SMS activity, dropped calls, and revenue performance.
 
 ### Page 4 – Customer Support Analysis
 
-![Customer Support Analysis](assets/dashboard/Customer_Support_Analysis.png)
+![Customer Support Analysis](assets/Dashboard/Customer_Support_Analysis.png)
 
 Monitors support ticket volume, ticket categories, open and resolved tickets, escalations, high-priority cases, and resolution performance.
 
